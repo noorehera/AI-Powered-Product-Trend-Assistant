@@ -1,0 +1,19 @@
+categories:
+  - id: immune_support
+    name: Immune Support
+    keywords: [immune, immunity, elderberry, vitamin c, zinc, echinacea]
+  - id: gut_health
+    name: Gut Health
+    keywords: [probiotic, prebiotic, digestive, gut, microbiome, fiber]
+  - id: energy
+    name: Energy
+    keywords: [energy, stamina, b12, caffeine, adaptogen, fatigue]
+  - id: sleep
+    name: Sleep
+    keywords: [sleep, melatonin, rest, calm, magnesium glycinate]
+  - id: joint_health
+    name: Joint Health
+    keywords: [joint, collagen, glucosamine, mobility, arthritis, turmeric]
+  - id: beauty_from_within
+    name: Beauty-from-within
+    keywords: [skin, hair, nail, biotin, hyaluronic, beauty]
